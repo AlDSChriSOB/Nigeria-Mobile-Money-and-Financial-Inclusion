@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "url": "https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/GlobalFindexDatabase2025.csv",
+      "sha256": "dce89f60a9aceaf60a7be62b56b6a52e4d47405ee48fe2e2227da60f2a9d51cd"
+    }
+  ],
+  "observations": 57,
+  "findings": {
+    "national_mobile_money_accounts_pct": 32.791,
+    "men_minus_women_pp": 15.54,
+    "urban_minus_rural_pp": 9.09,
+    "age_25plus_minus_15to24_pp": 10.08
+  },
+  "limitations": "World Bank Global Findex 2025 country-level public aggregate database. Shares refer to adults age 15+. Blank means unavailable; it is not zero. Urban/rural are residence groups, not state estimates. These are national survey estimates, not provider counts, app-level adoption or evidence of causation."
+}
